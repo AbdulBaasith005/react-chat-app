@@ -1,0 +1,40 @@
+:root{
+  --bg:#121317;
+  --panel:#1e1e25;
+  --muted:#9aa0a6;
+  --accent:#1565d8;
+  --red:#b00020;
+}
+
+body{ margin:0; font-family:Inter, Arial, sans-serif; background:var(--bg); color:#fff; height:100vh }
+
+.auth-page{ display:flex; align-items:center; justify-content:center; height:100vh }
+.auth-box{ background:var(--panel); padding:20px; border-radius:8px; width:320px; display:flex; flex-direction:column; gap:10px }
+input{ padding:10px; border-radius:6px; border:1px solid #2a2a33; background:transparent; color:#fff }
+.btn-primary{ background:var(--accent); color:#fff; border:none; padding:8px 12px; border-radius:6px }
+.btn-ghost{ background:transparent; color:#fff; border:1px solid #333; padding:8px 12px; border-radius:6px }
+.btn-logout{ background:var(--red); color:#fff; border:none; padding:8px 12px; border-radius:6px; cursor:pointer }
+
+.app-root{ display:flex; height:100vh }
+.left-col{ width:25%; background:var(--panel); display:flex; flex-direction:column }
+.right-col{ width:75%; display:flex; flex-direction:column }
+.header{ display:flex; justify-content:space-between; align-items:center; padding:12px; background:var(--panel); color:#fff }
+.userlist{ padding:12px; overflow:auto }
+.search-form{ display:flex; gap:8px; margin-bottom:12px }
+.friends{ display:flex; flex-direction:column; gap:8px }
+.friend-item{ padding:8px; border-radius:6px; background:#111; cursor:pointer }
+.search-results{ margin-top:12px }
+.result-item{ display:flex; justify-content:space-between; padding:6px; background:#0f0f12; margin-bottom:6px }
+
+.chat{ display:flex; flex-direction:column; height:100vh; background:transparent }
+.chat-top{ padding:12px; border-bottom:1px solid #222 }
+.chat-body{ padding:12px; overflow:auto; flex:1; display:flex; flex-direction:column; gap:8px }
+.msg{ display:inline-block; margin-bottom:8px; padding:10px 12px; border-radius:8px; background:var(--panel); color:#fff; max-width:70% }
+.msg-sent{ margin-left:auto; text-align:right }
+.msg-recv{ margin-right:auto; text-align:left }
+
+.message-input{ display:flex; gap:8px; padding:12px; align-items:center; border-top:1px solid #222; background:var(--panel) }
+.message-input input{ flex:1; background:transparent; color:#fff; border:1px solid #2a2a33; padding:8px; border-radius:6px }
+.btn-send{ background:var(--accent); color:#fff; border:none; padding:8px 12px; border-radius:6px }
+
+.chat-empty{ padding:20px; color:var(--muted) }
